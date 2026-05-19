@@ -1,0 +1,6 @@
+flask
+requests
+aiohttp
+protobuf
+protobuf-decoder
+pycryptodome
